@@ -1,0 +1,201 @@
+
+
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f9;
+}
+
+.container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  text-align: center;
+  color: #333;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+input {
+  width: 95%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.error {
+  color: red;
+  text-align: center;
+}
+
+p {
+  text-align: center;
+}
+
+
+
+/* Global reset */
+body {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  background: #f8f9fa;
+  color: #333;
+}
+
+/* Container */
+.container {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Buttons */
+.btn {
+  border: none;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-success {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+}
+
+.btn-danger {
+  background-color: #72091481;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #07941e;
+}
+
+.btn-primary {
+  background-color: #012e5f;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #033d7c85;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+  color: rgb(0, 0, 0);
+}
+
+.btn-secondary:hover {
+  background-color: #5a6268;
+}
+
+.note-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 1.5rem;             /* pehle 1rem tha */
+  min-height: 220px;           /* card ko thoda lamba kiya */
+  box-shadow: 0 3px 6px rgba(0,0,0,0.07);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.note-card:hover {
+  box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+  transform: translateY(-2px);
+}
+
+.note-title {
+  font-size: 1.4rem;           /* pehle 1.2rem tha */
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+  color: #111;
+}
+
+.note-content {
+  font-size: 1rem;             /* thoda bada */
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 1.2rem;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;                 /* gap bhi bada */
+}
+
+@media (min-width: 768px) {
+  .notes-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.note-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Loading & Empty states */
+.loading,
+.empty {
+  text-align: center;
+  color: #6c757d;
+  margin-top: 2rem;
+}
